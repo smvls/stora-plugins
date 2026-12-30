@@ -1,6 +1,6 @@
 {
   "name": "stora-app-growth",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Turn your agent into an ASO and Apple Ads expert. Find keywords you can win, improve store listings and build your next organic growth plan.",
   "author": {
     "name": "Endless River Labs Ltd.",
@@ -28,6 +28,7 @@
   ],
   "privacyPolicyUrl": "https://stora.rocks/privacy",
   "displayName": "Stora: ASO & Apple Ads",
+  "icon": "./assets/logo.png",
   "supportUrl": "https://stora.rocks/support",
   "documentationUrl": "https://github.com/smvls/stora-plugins#readme",
   "termsOfServiceUrl": "https://stora.rocks/terms"

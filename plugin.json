@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "stora-app-growth",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Turn your agent into an ASO and Apple Ads expert. Find keywords you can win, improve store listings and build your next organic growth plan.",
   "author": {
     "name": "Endless River Labs Ltd.",
